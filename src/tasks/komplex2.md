@@ -1,6 +1,6 @@
 # Komplex feladatgyűjtemény 2.
 
-Tervezett dátum: **2026. 12. 26.**
+Tervezett dátum: **2026. 12. 22.**
 
 ---
 
