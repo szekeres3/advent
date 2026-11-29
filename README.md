@@ -1,4 +1,4 @@
-# Adventi informatika
+# Informatikai mikulás gyakorló
 
 ## A projekt felépítése
 
@@ -28,7 +28,7 @@ scratch                (mentett Scratch projektek)
 
 ## Célok
 
-> Online felület és feladatok biztosítása, a digitális kultúra tantárgyon belül, a diákok számára az adventi időszakra.
+> Online felület és feladatok biztosítása, a digitális kultúra tantárgyon belül, a diákok számára az decemberi időszakra.
 
 ## Készítők
 

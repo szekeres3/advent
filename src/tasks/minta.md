@@ -9,7 +9,7 @@ Tervezett dátum: **2026. 12. 01.**
 
 ### Bevezető
 
-Üdvözöllek az adventi gyakorlónk oldalán.  
+Üdvözöllek a decemberi gyakorlónk oldalán.  
 Az oldal célja az informatikai gondolkodás fejlesztése, a digitális kultúra témakörében megjelenő problémák ütemezett gyakorlása.
 
 Jó időtöltést kívánok,  
